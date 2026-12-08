@@ -105,6 +105,9 @@ No death puff: bodies vanish silently on landing (the Wind Charged burst effects
 
 This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
 
+[Orbital Airstrike](https://modrinth.com/mod/orbitalairstrike)  
+CC BY 4.0 — Credit: @Hongs4447
+
 Copyright (c) 2026 hongs4447
 
 You are free to share and adapt this project, provided appropriate credit is given.
