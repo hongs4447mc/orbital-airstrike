@@ -99,3 +99,14 @@ If some mobs have not landed 1 second after the first, the whole volley goes off
 Timing: the volley goes off on the same tick the last mob lands (longest wait SYNC_TIMEOUT_TICKS = 20, 1 second after the first landing). Bodies are held 19 ticks before they are removed, which is when Wind Charged bursts go off.
 
 No death puff: bodies vanish silently on landing (the Wind Charged burst effects are untouched).
+
+
+## License
+
+This project is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Copyright (c) 2026 hongs4447
+
+You are free to share and adapt this project, provided appropriate credit is given.
+
+https://creativecommons.org/licenses/by/4.0/
